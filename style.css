@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.home {
+        width: 100%;
+    height: 90vh;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                      url("./src/banner.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.content{
+    text-align: center;
+    padding-top: 200px;
+}
+.checked{
+    color: orange;
+}
+.service .card i{
+    font-size: 80px;
+    text-align: center;
+    color: orange;
+    margin-top: 20px;
+}
+.social-link{
+    display: flex;
+    justify-content: center;
+}
+.social-link i{
+    padding: 10px;
+    padding-right: 30px;
+    border-radius: 5px;
+    font-size: 20px;
+    background: black;
+    color: white;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+.home .content h1{
+    font-size: 80px;
+}
